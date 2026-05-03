@@ -1,0 +1,8 @@
+flask
+flask-sqlalchemy
+langchain
+langchain-google-genai
+python-dotenv
+pandas
+openpyxl
+pillow
